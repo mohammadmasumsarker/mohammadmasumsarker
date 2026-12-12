@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Al Amin — Bangladeshi Creator & Builder" width="100%"/>
+<img src="assets/banner.svg" alt="Mohammad Masum Sarker — Bangladeshi Creator & Builder" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=E8B84B&center=true&vCenter=true&width=600&lines=Building+NewsFelixai;Running+AmericaTechDaily;News+automation+%26+bots+that+run+themselves" alt="What I do"/>
 
@@ -8,7 +8,7 @@
 
 ## 👋 About me
 
-I'm **Al Amin** — a Bangladeshi creator and builder based in Malaysia. I build news media and small web tools: news automation and bots that run themselves, publishing around the clock across the web, Telegram, Facebook and YouTube.
+I'm **Mohammad Masum Sarker** — a Bangladeshi creator and builder based in Malaysia. I build news media and small web tools: news automation and bots that run themselves, publishing around the clock across the web, Telegram, Facebook and YouTube.
 
 ## 🚀 What I'm building
 
