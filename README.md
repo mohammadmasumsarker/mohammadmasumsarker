@@ -58,6 +58,14 @@ I'm **Mohammad Masum Sarker** — a Bangladeshi creator and builder based in Mal
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammadmasumsarker&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
 <img height="170" src="https://streak-stats.demolab.com/?user=mohammadmasumsarker&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammadmasumsarker/mohammadmasumsarker/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohammadmasumsarker/mohammadmasumsarker/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mohammadmasumsarker/mohammadmasumsarker/output/github-contribution-grid-snake.svg"/>
+</picture>
+
 </div>
 
 ## 📌 Right Now
