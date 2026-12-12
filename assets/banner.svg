@@ -23,7 +23,7 @@
   <rect x="0" y="0" width="10" height="320" fill="#c0392b"/>
 
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="600" y="128" text-anchor="middle" font-size="72" font-weight="800" letter-spacing="6" fill="#ffffff">AL AMIN</text>
+    <text x="600" y="128" text-anchor="middle" font-size="54" font-weight="800" letter-spacing="4" fill="#ffffff">MOHAMMAD MASUM SARKER</text>
     <rect x="470" y="148" width="260" height="4" rx="2" fill="url(#gold)"/>
     <text x="600" y="192" text-anchor="middle" font-size="27" font-weight="600" letter-spacing="3" fill="#e8b84b">BANGLADESHI CREATOR &amp; BUILDER</text>
     <text x="600" y="230" text-anchor="middle" font-size="19" letter-spacing="1.5" fill="#b9c6e4">Bangladesh &#8594; Malaysia &#183; News media &#183; Automation &#183; Bots</text>
