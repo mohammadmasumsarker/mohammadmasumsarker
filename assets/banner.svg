@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1226"/>
+      <stop offset="55%" stop-color="#14295c"/>
+      <stop offset="100%" stop-color="#0b1226"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8b84b"/>
+      <stop offset="100%" stop-color="#c0392b"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#dots)"/>
+  <circle cx="1060" cy="40" r="150" fill="#e8b84b" opacity="0.08"/>
+  <circle cx="1130" cy="300" r="110" fill="#c0392b" opacity="0.10"/>
+  <circle cx="90" cy="300" r="90" fill="#2e6fd8" opacity="0.10"/>
+
+  <rect x="0" y="0" width="10" height="320" fill="#c0392b"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="600" y="128" text-anchor="middle" font-size="72" font-weight="800" letter-spacing="6" fill="#ffffff">AL AMIN</text>
+    <rect x="470" y="148" width="260" height="4" rx="2" fill="url(#gold)"/>
+    <text x="600" y="192" text-anchor="middle" font-size="27" font-weight="600" letter-spacing="3" fill="#e8b84b">BANGLADESHI CREATOR &amp; BUILDER</text>
+    <text x="600" y="230" text-anchor="middle" font-size="19" letter-spacing="1.5" fill="#b9c6e4">Bangladesh &#8594; Malaysia &#183; News media &#183; Automation &#183; Bots</text>
+    <text x="600" y="272" text-anchor="middle" font-size="17" letter-spacing="2" fill="#7f8fb8">NEWSFELIXAI &#183; AMERICATECHDAILY &#183; COZY CRUMB KITCHEN</text>
+  </g>
+</svg>
