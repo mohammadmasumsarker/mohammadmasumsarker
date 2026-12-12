@@ -2,7 +2,7 @@
 
 **Bangladeshi creator & builder, based in Malaysia** 🇧🇩 → 🇲🇾
 
-I build Bengali-language media and small web tools — news automation, poetry cards, story videos, and bots that run themselves.
+I build news media and small web tools — news automation and bots that run themselves.
 
 ---
 
@@ -10,8 +10,6 @@ I build Bengali-language media and small web tools — news automation, poetry c
 
 - **📰 [NewsFelixai](https://newsfelixai.com)** — a bilingual Bangla–English news portal fed by a 13-outlet Bangladeshi news pipeline, publishing to the web, [Telegram](https://t.me/NewsFelixai), Facebook and [YouTube](https://www.youtube.com/@NewsFelixai) around the clock
 - **🇺🇸 [AmericaTechDaily](https://americatechdaily.com)** — daily US tech & AI news in English: AI companies, chips, policy and business
-- **✒️ দুই লাইন** — daily two-line Bengali shayari cards (Nazrul, Iqbal, Ghalib and more) on Facebook
-- **🎬 গল্পের ঝুলি** — cinematic Bengali short-story videos on TikTok
 - **🧁 [Cozy Crumb Kitchen](https://cozycrumbkitchen.blogspot.com)** — a Christmas baking blog and Pinterest channel
 
 ## 🛠️ Tech I work with
