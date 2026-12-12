@@ -9,6 +9,7 @@ I build Bengali-language media and small web tools — news automation, poetry c
 ## 🚀 What I'm building
 
 - **📰 [NewsFelixai](https://newsfelixai.com)** — a bilingual Bangla–English news portal fed by a 13-outlet Bangladeshi news pipeline, publishing to the web, [Telegram](https://t.me/NewsFelixai), Facebook and [YouTube](https://www.youtube.com/@NewsFelixai) around the clock
+- **🇺🇸 [AmericaTechDaily](https://americatechdaily.com)** — daily US tech & AI news in English: AI companies, chips, policy and business
 - **✒️ দুই লাইন** — daily two-line Bengali shayari cards (Nazrul, Iqbal, Ghalib and more) on Facebook
 - **🎬 গল্পের ঝুলি** — cinematic Bengali short-story videos on TikTok
 - **🧁 [Cozy Crumb Kitchen](https://cozycrumbkitchen.blogspot.com)** — a Christmas baking blog and Pinterest channel
@@ -26,6 +27,7 @@ Python · JavaScript · HTML/CSS · Kotlin · Telegram bots · Cloudflare Worker
 ## 📫 Find me
 
 - 🌐 [newsfelixai.com](https://newsfelixai.com)
+- 🇺🇸 [americatechdaily.com](https://americatechdaily.com)
 - 📺 [YouTube — NewsFelixai](https://www.youtube.com/@NewsFelixai)
 - ✈️ [Telegram — @NewsFelixai](https://t.me/NewsFelixai)
 
