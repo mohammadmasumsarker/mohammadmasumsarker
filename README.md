@@ -17,6 +17,7 @@ I'm **Mohammad Masum Sarker** — a Bangladeshi creator and builder based in Mal
 | 📰 **[NewsFelixai](https://newsfelixai.com)** | Bilingual Bangla–English news portal fed by a 13-outlet Bangladeshi news pipeline — web, [Telegram](https://t.me/NewsFelixai), Facebook and [YouTube](https://www.youtube.com/@NewsFelixai) |
 | 🇺🇸 **[AmericaTechDaily](https://americatechdaily.com)** | Daily US tech & AI news in English — AI companies, chips, policy and business |
 | 🧁 **[Cozy Crumb Kitchen](https://cozycrumbkitchen.blogspot.com)** | Christmas baking blog and Pinterest channel |
+| 🏡 **[CozyNest Home](https://cozynesthome-blog.blogspot.com)** | Cozy home decor ideas — Christmas & winter styling on a budget |
 
 ## 🛠️ Tech I work with
 
