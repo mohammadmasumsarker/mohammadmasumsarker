@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1226"/>
@@ -9,24 +9,37 @@
       <stop offset="0%" stop-color="#e8b84b"/>
       <stop offset="100%" stop-color="#c0392b"/>
     </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8b84b"/>
+      <stop offset="55%" stop-color="#c0392b"/>
+      <stop offset="100%" stop-color="#2e6fd8"/>
+    </linearGradient>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.07"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="320" fill="url(#dots)"/>
-  <circle cx="1060" cy="40" r="150" fill="#e8b84b" opacity="0.08"/>
-  <circle cx="1130" cy="300" r="110" fill="#c0392b" opacity="0.10"/>
-  <circle cx="90" cy="300" r="90" fill="#2e6fd8" opacity="0.10"/>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#dots)"/>
+  <circle cx="1080" cy="30" r="160" fill="#e8b84b" opacity="0.08">
+    <animate attributeName="opacity" values="0.05;0.11;0.05" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1150" cy="320" r="120" fill="#c0392b" opacity="0.10"/>
+  <circle cx="60" cy="330" r="100" fill="#2e6fd8" opacity="0.10"/>
+  <rect x="0" y="0" width="10" height="340" fill="#c0392b"/>
 
-  <rect x="0" y="0" width="10" height="320" fill="#c0392b"/>
+  <!-- Monogram -->
+  <circle cx="160" cy="170" r="82" fill="#101d3d" stroke="url(#ring)" stroke-width="5"/>
+  <circle cx="160" cy="170" r="66" fill="none" stroke="#e8b84b" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <text x="160" y="192" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#e8b84b">MS</text>
 
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="600" y="128" text-anchor="middle" font-size="54" font-weight="800" letter-spacing="4" fill="#ffffff">MOHAMMAD MASUM SARKER</text>
-    <rect x="470" y="148" width="260" height="4" rx="2" fill="url(#gold)"/>
-    <text x="600" y="192" text-anchor="middle" font-size="27" font-weight="600" letter-spacing="3" fill="#e8b84b">BANGLADESHI CREATOR &amp; BUILDER</text>
-    <text x="600" y="230" text-anchor="middle" font-size="19" letter-spacing="1.5" fill="#b9c6e4">Bangladesh &#8594; Malaysia &#183; News media &#183; Automation &#183; Bots</text>
-    <text x="600" y="272" text-anchor="middle" font-size="17" letter-spacing="2" fill="#7f8fb8">NEWSFELIXAI &#183; AMERICATECHDAILY &#183; COZY CRUMB KITCHEN &#183; COZYNEST HOME</text>
+    <text x="292" y="138" font-size="50" font-weight="800" letter-spacing="3" fill="#ffffff">MOHAMMAD MASUM SARKER</text>
+    <rect x="296" y="156" width="300" height="4" rx="2" fill="url(#gold)">
+      <animate attributeName="width" values="300;520;300" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="296" y="198" font-size="25" font-weight="600" letter-spacing="3" fill="#e8b84b">BANGLADESHI CREATOR &amp; BUILDER</text>
+    <text x="296" y="234" font-size="19" letter-spacing="1.2" fill="#b9c6e4">Bangladesh &#8594; Malaysia &#183; News Media &#183; Automation &#183; Bots</text>
+    <text x="296" y="278" font-size="16" letter-spacing="2" fill="#7f8fb8">NEWSFELIXAI &#183; AMERICATECHDAILY &#183; COZY CRUMB KITCHEN &#183; COZYNEST HOME</text>
   </g>
 </svg>
